@@ -1,0 +1,52 @@
+Priority,Festival,Type,CityRegion,KnownSource,ResearchStatus,NeedSponsorExtraction,NeedPartnerPackageMapping,CommercialRelevance
+1,Hills of Rock,Rock/Metal,Plovdiv,https://hillsofrock.com/en/,Existing + needs 2025/2026 update,YES,YES,High
+2,Midalidare Rock In The Wine Valley,Rock/Wine,Mogilovo/Chirpan,https://midalidarerock.bg/eng,Existing + official partners page found,YES,YES,High
+3,SPICE Music Festival,Pop/90s/Dance,Burgas,https://spicemusicfest.bg/en/,Existing + needs partner extraction,YES,YES,High
+4,A to JazZ Festival,Jazz/World Music,Sofia,https://atojazz.bg/en/partners/,New source found,YES,YES,High
+5,Bansko Jazz Fest,Jazz,Bansko,https://banskojazzfest.bg/en/home/,New source found,YES,YES,High
+6,Plovdiv Jazz Fest,Jazz,Plovdiv,https://plovdivjazzfest.com/,New source found via Europe Jazz Network,YES,YES,High
+7,Sofia Summer Fest,Multi-genre urban festival,Sofia,https://sofiasummerfest.bg/,Existing + needs partner extraction,YES,YES,High
+8,Beerfest Stara Zagora,Beer/Music,Stara Zagora,Existing database,Existing,YES,YES,High
+9,Kapana Fest,Urban music/art/food,Plovdiv,Existing database,Existing,YES,YES,High
+10,SoAlive Music Conference & Festival,Showcase/conference,Sofia,https://soalivemusicconference.com/festival/,New source found,YES,YES,High
+11,Wrong Fest,Alternative music,Plovdiv/Sofia region,TBD,Needs research,YES,YES,Medium
+12,Meadows in the Mountains,Electronic/indie,Rhodopes,TBD,Needs research,YES,YES,Medium
+13,Beglika Fest,Music/nature,Rhodopes,TBD,Needs research,YES,YES,Medium
+14,Wake Up Stran-Jah,Reggae/world/eco,Strandzha,TBD,Needs research,YES,YES,Medium
+15,Open Buzludzha,Festival/music/cause,Buzludzha,TBD,Needs research,YES,YES,Medium
+16,Francofolies Bulgaria,Pop/international,Blagoevgrad,TBD,Needs research,YES,YES,High
+17,Coca-Cola The Voice Happy Energy Tour,Music tour,National,TBD,Existing sponsor example,YES,YES,High
+18,Teen Boom Fest,Youth/TikTok/music,Burgas,Existing database,Existing,YES,YES,Medium
+19,One Love Tour,Music/urban,National,TBD,Needs research,YES,YES,Medium
+20,Opera Open,Opera/classical,Plovdiv,TBD,Needs research,YES,YES,Medium
+21,Varna Summer International Music Festival,Classical/jazz,Varna,TBD,Needs research,YES,YES,Medium
+22,Sofia Music Weeks,Classical,Sofia,TBD,Needs research,YES,YES,Medium
+23,Apollonia Festival of Arts,Music/arts,Sozopol,TBD,Needs research,YES,YES,High
+24,Brazzobrazzie,Brass/jazz,Sofia,TBD,Needs research,YES,YES,Medium
+25,Jazz Forum Stara Zagora,Jazz,Stara Zagora,TBD,Needs research,YES,YES,Medium
+26,Varna Jazz Days,Jazz,Varna,TBD,Needs research,YES,YES,Medium
+27,Burgas Jazz Festival,Jazz,Burgas,TBD,Needs research,YES,YES,Medium
+28,Spirit of Burgas,Music festival,Burgas,TBD,Check active/inactive,YES,YES,Medium
+29,Sunland Festival,Music/experience,TBD,TBD,Needs research,YES,YES,Medium
+30,Pirin Folk,Folk/pop folk,Sandanski,TBD,Needs research,YES,YES,High
+31,Burgas and the Sea,Music contest/festival,Burgas,TBD,Needs research,YES,YES,Medium
+32,Rozhen National Folklore Fair,Folklore,Rozhen,TBD,Needs research,YES,YES,High
+33,Koprivshtitsa National Folklore Festival,Folklore,Koprivshtitsa,TBD,Needs research,YES,YES,High
+34,Zheravna Festival,Folklore/traditional,Zheravna,TBD,Needs research,YES,YES,Medium
+35,The Muses Festival,Youth arts/music,Sozopol/Sofia,https://muzite.org/en/sponsors/,New source found,YES,YES,Medium
+36,PhillGood Festival,Music/lifestyle,Plovdiv,https://fest-bg.com/,New from directory,YES,YES,High
+37,Scene of the Peaks,Music/rock/culture,Belogradchik,https://fest-bg.com/,New from directory,YES,YES,Medium
+38,AURA Festival,Music/experience,TBD,TBD,Existing Vivacom participation mention,YES,YES,Medium
+39,BG Radio Awards,Music/media,Sofia,TBD,Existing Vivacom participation mention,YES,YES,High
+40,SPICE-adjacent Burgas summer events,Music/tourism,Burgas,TBD,Needs cluster research,YES,YES,Medium
+41,Kavarna Rock legacy/rock events,Rock,Kavarna,TBD,Check active/inactive,YES,YES,Low
+42,Varna Rock Adventure/Rock events,Rock,Varna,TBD,Needs research,YES,YES,Medium
+43,Plovdiv Stage Park concerts/festivals,Music,Plovdiv,TBD,Needs research,YES,YES,Medium
+44,Sofia Live Festival,Music,Sofia,TBD,Needs research,YES,YES,Medium
+45,Station Street Festival,Urban/music,Plovdiv,TBD,Needs research,YES,YES,Medium
+46,KvARTal Festival,Urban/culture/music,Sofia,TBD,Needs research,YES,YES,Medium
+47,Bansko Nomad Fest,Conference/community,Bansko,TBD,Non-music but sponsorship-relevant,YES,YES,Medium
+48,Wine & Spirits Fest Burgas,Wine/spirits,Burgas,Existing database,Existing,YES,YES,Medium
+49,Sofia Film Fest,Culture/media,Sofia,Existing database,Existing,YES,YES,Low
+50,Regional folklore/music-culinary festivals,Music/food/regional,National,https://festivali.eu/,Needs bulk expansion,YES,YES,Medium
+
